@@ -6,13 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>whad_ | portfolio</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <div class="sticky-header-wrapper">
-        <div class="box profile-box">
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="wrap profile">
             <div class="pfp-wrapper">
                 <img class="pfp"
                     src="https://pub-252b0bbe07bc47879af3242c70fb2956.r2.dev/profile.png"
@@ -23,287 +26,190 @@
             </div>
 
             <div class="profile-info">
-                <div class="profile-header-details">
-                    <h2>whad | Full-Stack Scripter & UI/UX Designer</h2>
-                    <p>@imwhad</p>
+                <p class="label">@imwhad</p>
+                <h1>whad <span class="role">Full-Stack Scripter &amp; UI/UX Designer</span></h1>
+            </div>
 
-                    <div class="tag-container">
-                        <span class="skill-tag">Full-Stack</span>
-                        <span class="skill-tag">Front-End</span>
-                        <span class="skill-tag">Back-End</span>
-                        <span class="skill-tag">20 y/o</span>
-                        <span class="skill-tag">8+ Years Scripting</span>
-                        <span class="skill-tag">UI/UX</span>
-                        <span class="skill-tag">Fast Delivery</span>
-                        <span class="skill-tag">Any Framework</span>
-                    </div>
-                </div>
+            <nav class="header-actions" aria-label="Contact">
+                <a class="btn" href="https://www.roblox.com/users/167543933/profile">Roblox</a>
+                <a class="btn btn-strong" href="https://discord.com/users/990061722129825812">Discord</a>
+            </nav>
+
+            <div class="tag-container">
+                <span class="tag">Full-Stack</span>
+                <span class="tag">Front-End</span>
+                <span class="tag">Back-End</span>
+                <span class="tag">20 y/o</span>
+                <span class="tag">8+ Years Scripting</span>
+                <span class="tag">UI/UX</span>
+                <span class="tag">Fast Delivery</span>
+                <span class="tag">Any Framework</span>
             </div>
         </div>
-    </div>
-    <!-- LATEST  -->
-    <div class="grid">
-        <div class="grid">
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box">
-                        <div class="sub-box-content">
-                            <h3 class="sub-title">⚡Latest Projects</h3>
-                            <hr class="sub-divider">
-                            <p class="sub-text"><br>These three of my most recent projects, each showcasing different
-                                capabilities.</br><br>🛠️I build almost everything you see in the videos myself: the
-                                code, UI/UX design, meshes, textures, animations, buildings, and all the visual
-                                elements.</p>
-                        </div>
-                    </div>
-                </div>
+    </header>
+
+    <main class="wrap">
+        <!-- LATEST PROJECTS -->
+        <section>
+            <div class="section-head">
+                <h2 class="label">Latest Projects</h2>
+                <span class="label">3 projects</span>
             </div>
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box-content">
-                        <h3 class="sub-title">🧢UGC Maker Game</h3>
-                        <hr class="sub-divider">
-                        <div class="box video-box">
-                            <div class="ratio-aspect">
-                                <video autoplay loop muted oncontextmenu="return false;">
-                                    <source
-                                        src="https://pub-252b0bbe07bc47879af3242c70fb2956.r2.dev/ugc_maker-trim.mp4"
-                                        type="video/mp4">
-                                </video>
-                            </div>
-                        </div>
-                        <hr class="sub-divider">
-                        <p class="sub-text">Full EditableImage and EditableMesh pipeline, real-time texture painting with Brush, Sticker and Eraser, Layer system with UV Atlas packing, Undo/Redo history, seamless Add-On swaps, Try-On preview, Declarative UI and more.</p>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box-content">
-                        <h3 class="sub-title">🎯Weapon Training</h3>
-                        <hr class="sub-divider">
-                        <div class="box video-box">
-                            <div class="ratio-aspect">
-                                <video autoplay loop muted oncontextmenu="return false;">
-                                    <source
-                                        src="https://pub-252b0bbe07bc47879af3242c70fb2956.r2.dev/videmodels-comp1.mp4"
-                                        type="video/mp4">
-                                </video>
-                            </div>
-                        </div>
-                        <hr class="sub-divider">
-                        <p class="sub-text">Full real-time Server-Client Ammo and Loadout replication, First and third
-                            Person, Raycasted Bullets, Grenade system, Melee, CFrame animations, Shoot Animations,
-                            Reload
-                            system, Visuals and Damage</p>
-                    </div>
-                </div>
+            <div class="intro">
+                <p>These are three of my most recent projects, each showcasing different capabilities.</p>
+                <p>I build almost everything you see in the videos myself: the code, UI/UX design, meshes, textures,
+                    animations, buildings, and all the visual elements.</p>
             </div>
 
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box-content">
-                        <h3 class="sub-title">🎣Fishing</h3>
-                        <hr class="sub-divider">
-                        <div class="box video-box">
-                            <div class="ratio-aspect">
-                                <video autoplay loop muted oncontextmenu="return false;">
-                                    <source
-                                        src="https://pub-252b0bbe07bc47879af3242c70fb2956.r2.dev/fishes_showcase.mp4"
-                                        type="video/mp4">
-                                </video>
-                            </div>
-                        </div>
-                        <hr class="sub-divider">
-                        <p class="sub-text">Full DataStorage, Replication, Inventory, Rarity System, Fishing RNG,
-                            Animations,
+            <div class="cells cells-3">
+                <article class="cell project">
+                    <video autoplay loop muted playsinline oncontextmenu="return false;">
+                        <source src="https://pub-252b0bbe07bc47879af3242c70fb2956.r2.dev/ugc_maker-trim.mp4" type="video/mp4">
+                    </video>
+                    <div class="cell-body">
+                        <h3>UGC Maker Game</h3>
+                        <p>Full EditableImage and EditableMesh pipeline, real-time texture painting with Brush, Sticker
+                            and Eraser, Layer system with UV Atlas packing, Undo/Redo history, seamless Add-On swaps,
+                            Try-On preview, Declarative UI and more.</p>
+                    </div>
+                </article>
+
+                <article class="cell project">
+                    <video autoplay loop muted playsinline oncontextmenu="return false;">
+                        <source src="https://pub-252b0bbe07bc47879af3242c70fb2956.r2.dev/videmodels-comp1.mp4" type="video/mp4">
+                    </video>
+                    <div class="cell-body">
+                        <h3>Weapon Training</h3>
+                        <p>Full real-time Server-Client Ammo and Loadout replication, First and third Person, Raycasted
+                            Bullets, Grenade system, Melee, CFrame animations, Shoot Animations, Reload system, Visuals
+                            and Damage</p>
+                    </div>
+                </article>
+
+                <article class="cell project">
+                    <video autoplay loop muted playsinline oncontextmenu="return false;">
+                        <source src="https://pub-252b0bbe07bc47879af3242c70fb2956.r2.dev/fishes_showcase.mp4" type="video/mp4">
+                    </video>
+                    <div class="cell-body">
+                        <h3>Fishing</h3>
+                        <p>Full DataStorage, Replication, Inventory, Rarity System, Fishing RNG, Animations,
                             FilteringEnabled, Loading screen, Friend Boost, Earning offline, Declarative UI, Plots, Shop
                             and more.</p>
                     </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section>
+            <div class="cells cells-2">
+                <div class="cell cell-body">
+                    <h2>About me</h2>
+                    <p>I started scripting in Roblox Studio 8 years ago, mostly by taking other people's games apart to
+                        see how they worked and then rebuilding the systems myself. Everything on this page, the UI, the
+                        meshes, the textures, the animations, was built the same way: for my own projects first, long
+                        before I ever thought about taking on client work.</p>
+                    <p>I'm opening that work up now. I'm taking commissions and looking at part-time or full-time
+                        scripting roles, and I'd rather show you three finished systems than list a page of skills.</p>
+                </div>
+                <div class="cell cell-body">
+                    <h2>Why me?</h2>
+                    <p>I keep code modular and documented, so a project doesn't turn into a black box for the next
+                        person who opens it. The idea is that even if I stop working on a project, the studio is still
+                        able to work on it no matter what, plus it allows for smoother development overall.</p>
+                    <p>I've worked across a few different genres now (collection games, combat, tool-based systems) so I
+                        pick up new mechanics quickly instead of needing everything spelled out. Tell me what's broken
+                        or what's missing, and I'll get you a working build fast.</p>
                 </div>
             </div>
-        </div>
-    </div>
-    </div>
-        <!-- AVBOUT  -->
-    <div class="grid">
-        <div class="grid">
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box">
-                        <div class="sub-box-content">
-                            <h3 class="sub-title">About me</h3>
-                            <hr class="sub-divider">
-                            <p class="sub-text">I started scripting in Roblox Studio 8 years ago, mostly by taking
-                                other people's games apart to see how they worked and then rebuilding the systems
-                                myself. Everything on this page, the UI, the meshes, the textures, the animations, was
-                                built the same way: for my own projects first, long before I ever thought about taking
-                                on client work.
-                                <br>
-                                <br>
-                                I'm opening that work up now. I'm taking commissions and looking at part-time or
-                                full-time scripting roles, and I'd rather show you three finished systems than list a
-                                page of skills.</br>
-                            </p>
-                        </div>
+        </section>
+
+        <!-- DEVELOPMENT SERVICES -->
+        <section>
+            <div class="section-head">
+                <h2 class="label">My Development Services</h2>
+            </div>
+            <div class="cells cells-4">
+                <div class="cell cell-body">
+                    <h3>Gameplay Systems</h3>
+                    <ul>
+                        <li>Game loops</li>
+                        <li>Combat</li>
+                        <li>Weapons</li>
+                        <li>RNG Systems</li>
+                        <li>Effects &amp; Particles</li>
+                        <li>NPC / AI Logic</li>
+                        <li>State Machines</li>
+                    </ul>
+                </div>
+                <div class="cell cell-body">
+                    <h3>Backend &amp; Data</h3>
+                    <ul>
+                        <li>Datastores</li>
+                        <li>Large Inventories</li>
+                        <li>Offline Income</li>
+                        <li>Replication Logic</li>
+                        <li>Leaderboards</li>
+                        <li>Global Progression</li>
+                        <li>Server Security</li>
+                    </ul>
+                </div>
+                <div class="cell cell-body">
+                    <h3>UI &amp; Experience</h3>
+                    <ul>
+                        <li>UI Scripting</li>
+                        <li>Animations</li>
+                        <li>Responsive Layouts</li>
+                        <li>UI Logic</li>
+                        <li>Polished Flows</li>
+                        <li>Component UI Systems</li>
+                        <li>UI Design</li>
+                    </ul>
+                </div>
+                <div class="cell cell-body">
+                    <h3>Studio-Level Work</h3>
+                    <ul>
+                        <li>Optimization</li>
+                        <li>Refactoring</li>
+                        <li>Version Control</li>
+                        <li>Rojo + Git</li>
+                        <li>Documentation</li>
+                        <li>NDA-Friendly</li>
+                        <li>Fast Delivery</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- HIRE ME -->
+        <section>
+            <div class="section-head">
+                <h2 class="label">Hire Me</h2>
+            </div>
+            <div class="cells cells-2">
+                <div class="cell cell-body">
+                    <h3>Services</h3>
+                    <ul class="two-col">
+                        <li>Gameplay Systems</li>
+                        <li>Backend &amp; Datastores</li>
+                        <li>UI &amp; UX Implementation</li>
+                        <li>Studio-Level Optimization</li>
+                        <li>Full System Architecture</li>
+                        <li>Clean, Modular Codebases</li>
+                        <li>Complete Feature Development</li>
+                        <li>Debugging &amp; Polishing Passes</li>
+                    </ul>
+                </div>
+                <div class="cell cell-body cell-active">
+                    <h3>Contact</h3>
+                    <div class="contact-links">
+                        <a class="btn" href="https://discord.com/users/990061722129825812"><span>Discord</span> _whad</a>
+                        <a class="btn" href="https://www.roblox.com/users/167543933/profile"><span>Roblox</span> @imwhad</a>
                     </div>
                 </div>
             </div>
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box">
-                        <div class="sub-box-content">
-                            <h3 class="sub-title">Why me?</h3>
-                            <hr class="sub-divider">
-                            <p class="sub-text">I keep code modular and documented, so a project doesn't turn into a
-                                black box for the next person who opens it.
-                                The idea is that even if I stop working on a project, the studio is still able to work on it
-                                no matter what, plus it allows for smoother development overall.
-                                <br>
-                                <br>
-                                I've worked across a few different genres now (collection games, combat, tool-based
-                                systems) so I pick up new mechanics quickly instead of needing everything spelled out.
-                                Tell me what's broken or what's missing, and I'll get you a working build fast.</br></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- 4 skills  -->
-    <h2 class="center-header">My Development Services</h2>
-    <div class="grid">
-        <div class="grid">
-
-            <!-- 1 - Gameplay Systems -->
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box">
-                        <div class="sub-box-content">
-                            <h3 class="sub-title">Gameplay Systems</h3>
-                            <hr class="sub-divider">
-                            <p class="sub-text">
-                                • Game loops<br>
-                                • Combat<br>
-                                • Weapons<br>
-                                • RNG Systems<br>
-                                • Effects & Particles<br>
-                                • NPC / AI Logic<br>
-                                • State Machines
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2 - Backend & Data -->
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box">
-                        <div class="sub-box-content">
-                            <h3 class="sub-title">Backend & Data</h3>
-                            <hr class="sub-divider">
-                            <p class="sub-text">
-                                • Datastores<br>
-                                • Large Inventories<br>
-                                • Offline Income<br>
-                                • Replication Logic<br>
-                                • Leaderboards<br>
-                                • Global Progression<br>
-                                • Server Security
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 3 - UI & Experience -->
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box">
-                        <div class="sub-box-content">
-                            <h3 class="sub-title">UI & Experience</h3>
-                            <hr class="sub-divider">
-                            <p class="sub-text">
-                                • UI Scripting<br>
-                                • Animations<br>
-                                • Responsive Layouts<br>
-                                • UI Logic<br>
-                                • Polished Flows<br>
-                                • Component UI Systems<br>
-                                • UI Design
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 4 - Studio-Level Work -->
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box">
-                        <div class="sub-box-content">
-                            <h3 class="sub-title">Studio-Level Work</h3>
-                            <hr class="sub-divider">
-                            <p class="sub-text">
-                                • Optimization<br>
-                                • Refactoring<br>
-                                • Version Control<br>
-                                • Rojo + Git<br>
-                                • Documentation<br>
-                                • NDA-Friendly<br>
-                                • Fast Delivery
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </div>
-
-    <!-- Pricing, Tools and Contact  -->
-    <h2 class="center-header">Hire Me</h2>
-
-    <div class="grid">
-        <div class="grid">
-            <div class="box">
-                <div class="sub-grid">
-                    <div class="sub-box">
-                        <div class="sub-box-content">
-                            <div class="box">
-                                <h3 class="sub-title">Services</h3>
-                                <hr class="sub-divider">
-                                <p class="sub-text">
-                                    • Gameplay Systems<br>
-                                    • Backend & Datastores<br>
-                                    • UI & UX Implementation<br>
-                                    • Studio-Level Optimization<br>
-                                    • Full System Architecture<br>
-                                    • Clean, Modular Codebases<br>
-                                    • Complete Feature Development<br>
-                                    • Debugging & Polishing Passes
-                                </p>
-                            </div>
-                            <h2></h2>
-                            <div class="box">
-                                <h3 class="sub-title">Contact</h3>
-                                <hr class="sub-divider">
-                                <p class="sub-text">
-                                    <a href="https://discord.com/users/990061722129825812" class="no-blue-link">Discord:
-                                        _whad</a><br>
-                                    <a href="https://www.roblox.com/users/167543933/profile"
-                                        class="no-blue-link">Roblox: @imwhad</a>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+        </section>
+    </main>
 </body>
-
 
 </html>
