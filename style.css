@@ -121,7 +121,6 @@ a:focus-visible {
     width: 64px;
     height: 64px;
     object-fit: cover;
-    border: 1px solid var(--stroke-strong);
 }
 
 .status-indicator {
@@ -131,7 +130,7 @@ a:focus-visible {
     width: 22px;
     height: 22px;
     object-fit: cover;
-    border: 1px solid var(--bg);
+    border-radius: 50%; /* hides the black corners in the image */
 }
 
 h1 {
